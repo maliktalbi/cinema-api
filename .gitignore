@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.build/
+dist/
+.eggs/
+
+# Django
+db.sqlite3
+media/
+staticfiles/          # si STATIC_ROOT = "staticfiles"
+.env
+.env.local
+*.log
+
+# IDE/OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Docker
+*.pid
